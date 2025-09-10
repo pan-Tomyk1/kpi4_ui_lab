@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>UI Елементи</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Основні UI-елементи</h1>
+
+  <div class="element">
+    <h2>1. Radiobutton</h2>
+    <p>Кнопки-перемикачі дозволяють вибрати лише один варіант з кількох.</p>
+    <div class="demo">
+      <label><input type="radio" name="color"> Жовтий</label>
+      <label><input type="radio" name="color"> Салатний</label>
+    </div>
+  </div>
+
+  <div class="element">
+    <h2>2. Checkbox</h2>
+    <p>Прапорці дозволяють вибирати кілька варіантів одночасно.</p>
+    <div class="demo">
+      <label><input type="checkbox"> Варіант1</label>
+      <label><input type="checkbox"> Варіант2</label>
+      <label><input type="checkbox"> Варіант3</label>
+    </div>
+  </div>
+
+  <div class="element">
+    <h2>3. Text input</h2>
+    <p>Поле для введення тексту користувачем.</p>
+    <div class="demo">
+      <input type="text" placeholder="Введіть ім'я">
+    </div>
+  </div>
+
+  <div class="element">
+    <h2>4. Tabs</h2>
+    <p>Вкладки допомагають організовувати інформацію в секціях.</p>
+    <div class="demo">
+      <div class="tabs">
+        <div class="tab active" data-tab="tab1" onclick="openTab('tab1')">Вкладка 1</div>
+        <div class="tab" data-tab="tab2" onclick="openTab('tab2')">Вкладка 2</div>
+      </div>
+      <div id="tab1" class="tab-content">Вміст першої вкладки.</div>
+      <div id="tab2" class="tab-content" style="display:none">Вміст другої вкладки.</div>
+    </div>
+  </div>
+
+  <div class="element">
+    <h2>5. Button</h2>
+    <p>Кнопка виконує дію при натисканні.</p>
+    <div class="demo">
+      <button>Натисни мене</button>
+    </div>
+  </div>
+
+  <div class="element">
+    <h2>6. Text label</h2>
+    <p>Напис (мітка) пояснює значення поля або елемента.</p>
+    <div class="demo">
+      <label for="username">Ім'я користувача:</label>
+      <input type="text" id="username">
+    </div>
+  </div>
+
+  <div class="element">
+    <h2>7. Link</h2>
+    <p>Посилання веде на іншу сторінку чи ресурс.</p>
+    <div class="demo">
+      <a href="https://www.google.com" target="_blank">Відкрити Google</a>
+    </div>
+  </div>
+
+  <div class="element">
+    <h2>8. Tooltip</h2>
+    <p>Підказка з’являється при наведенні на елемент.</p>
+    <div class="demo">
+      <div class="tooltip">Наведи на мене
+        <span class="tooltiptext">Я підказка!</span>
+      </div>
+    </div>
+  </div>
+
+  <div class="element">
+    <h2>9. Dropdown list</h2>
+    <p>Випадаючий список дозволяє вибрати один варіант.</p>
+    <div class="demo">
+      <select>
+        <option>Варіант 1</option>
+        <option>Варіант 2</option>
+        <option>Варіант 3</option>
+      </select>
+    </div>
+  </div>
+
+  <div class="element">
+    <h2>10. Data grid</h2>
+    <p>Таблиця використовується для відображення даних у структурованому вигляді.</p>
+    <div class="demo">
+      <table>
+        <tr><th>ID</th><th>Ім'я</th><th>Вік</th></tr>
+        <tr><td>1</td><td>Ім'я1</td><td>17</td></tr>
+        <tr><td>2</td><td>Ім'я2</td><td>18</td></tr>
+        <tr><td>3</td><td>Ім'я3</td><td>19</td></tr>
+      </table>
+    </div>
+  </div>
+<script src="script.js"></script>
+</body>
+</html>
